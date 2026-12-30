@@ -1,4 +1,4 @@
-# TagliaTreno (beta)
+# DolceTreno (beta)
 
 App Android per seguire i treni in Italia: ritardi, binari, avvisi e biglietti. In prova, gratuita.
 

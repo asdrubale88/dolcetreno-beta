@@ -1,6 +1,6 @@
 # Licenze di terze parti
 
-TagliaTreno include il seguente software, i seguenti font, icone e dati. Third-party software and assets shipped in the app.
+DolceTreno include il seguente software, i seguenti font, icone e dati. Third-party software and assets shipped in the app.
 
 ## Icone Phosphor (MIT)
 
